@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'pratikshamudagl'
+        DOCKER_IMAGE = 'pratikshamudagl/lab5'
         DOCKER_CREDENTIALS = 'dockerfile_credentials'
     }
 
